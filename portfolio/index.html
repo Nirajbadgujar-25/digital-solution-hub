@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth" data-theme="brand-light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Solution Hub — Nraj Kiran Badgujar | Creative · Digital · Branding</title>
+  <meta name="description" content="Digital Solution Hub by Niraj Kiran Badgujar (Creative Head). Graphics Design Solutions, Digital & Watercolor Paintings, and Modern Website Development." />
+
+  <!-- Google Fonts: Montserrat (Headings) & Poppins (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['Montserrat', 'sans-serif'],
+            sans: ['Poppins', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* =====================================================================
+       5 BRIGHT, AIRY, HIGH-CONTRAST LIGHT THEMES (15-SECOND AUTO CHANGER)
+       ===================================================================== */
+    :root,
+    [data-theme="brand-light"] {
+      --bg-main: #FFFDF9;
+      --bg-alt: #FFF3E7;
+      --bg-card: #FFFFFF;
+      --bg-nav: rgba(255, 253, 249, 0.94);
+      --primary: #4B0E73;
+      --primary-hover: #3B095C;
+      --secondary: #FF7A00;
+      --secondary-hover: #E06B00;
+      --soft-tint: #E8E0F5;
+      --text-primary: #1E1030;
+      --text-secondary: #433258;
+      --text-muted: #6E5B85;
+      --border-color: #E7DAF6;
+      --stage-bg: linear-gradient(135deg, #FFF3E7 0%, #E8E0F5 100%);
+      --shadow-card: 0 12px 30px -10px rgba(75, 14, 115, 0.10);
+    }
+
+    [data-theme="crisp-studio"] {
+      --bg-main: #FFFFFF;
+      --bg-alt: #F8FAFC;
+      --bg-card: #FFFFFF;
+      --bg-nav: rgba(255, 255, 255, 0.94);
+      --primary: #3730A3;
+      --primary-hover: #312E81;
+      --secondary: #F59E0B;
+      --secondary-hover: #D97706;
+      --soft-tint: #EEF2FF;
+      --text-primary: #0F172A;
+      --text-secondary: #334155;
+      --text-muted: #64748B;
+      --border-color: #E2E8F0;
+      --stage-bg: linear-gradient(135deg, #F8FAFC 0%, #EEF2FF 100%);
+      --shadow-card: 0 12px 30px -10px rgba(15, 23, 42, 0.08);
+    }
+
+    [data-theme="fresh-mint"] {
+      --bg-main: #F7FCFA;
+      --bg-alt: #ECFDF5;
+      --bg-card: #FFFFFF;
+      --bg-nav: rgba(247, 252, 250, 0.94);
+      --primary: #047857;
+      --primary-hover: #065F46;
+      --secondary: #EA580C;
+      --secondary-hover: #C2410C;
+      --soft-tint: #D1FAE5;
+      --text-primary: #064E3B;
+      --text-secondary: #1F5B4B;
+      --text-muted: #4D7C6F;
+      --border-color: #C7EFE0;
+      --stage-bg: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+      --shadow-card: 0 12px 30px -10px rgba(4, 120, 87, 0.09);
+    }
+
+    [data-theme="sky-azure"] {
+      --bg-main: #F8FBFF;
+      --bg-alt: #EFF6FF;
+      --bg-card: #FFFFFF;
+      --bg-nav: rgba(248, 251, 255, 0.94);
+      --primary: #0369A1;
+      --primary-hover: #075985;
+      --secondary: #F97316;
+      --secondary-hover: #EA580C;
+      --soft-tint: #DBEAFE;
+      --text-primary: #0C4A6E;
+      --text-secondary: #2A5B7C;
+      --text-muted: #567F9E;
+      --border-color: #D2E4FB;
+      --stage-bg: linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%);
+      --shadow-card: 0 12px 30px -10px rgba(3, 105, 161, 0.09);
+    }
+
+    [data-theme="warm-blossom"] {
+      --bg-main: #FFFBFB;
+      --bg-alt: #FFF1F2;
+      --bg-card: #FFFFFF;
+      --bg-nav: rgba(255, 251, 251, 0.94);
+      --primary: #9F1239;
+      --primary-hover: #881337;
+      --secondary: #D97706;
+      --secondary-hover: #B45309;
+      --soft-tint: #FFE4E6;
+      --text-primary: #4C0519;
+      --text-secondary: #6E273A;
+      --text-muted: #935365;
+      --border-color: #FAD4D9;
+      --stage-bg: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%);
+      --shadow-card: 0 12px 30px -10px rgba(159, 18, 57, 0.09);
+    }
+
+    /* Smooth Light Theme Transitions */
+    body, header, section, footer, .theme-card, .theme-btn-primary, .theme-btn-secondary, .theme-badge, .theme-input, .theme-tab {
+      transition: background-color 0.7s ease, color 0.7s ease, border-color 0.7s ease, box-shadow 0.5s ease;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-primary);
+      font-family: 'Poppins', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Utility Classes Mapped to Light Theme Tokens */
+    .theme-nav { background-color: var(--bg-nav); border-color: var(--border-color); }
+    .theme-surface { background-color: var(--bg-alt); }
+    .theme-card { background-color: var(--bg-card); border: 1px solid var(--border-color); box-shadow: var(--shadow-card); }
+    .theme-border { border-color: var(--border-color); }
+    .theme-text-primary { color: var(--text-primary); }
+    .theme-text-secondary { color: var(--text-secondary); }
+    .theme-text-muted { color: var(--text-muted); }
+    .theme-primary-text { color: var(--primary); }
+    .theme-secondary-text { color: var(--secondary); }
+    .theme-primary-bg { background-color: var(--primary); }
+    .theme-secondary-bg { background-color: var(--secondary); }
+    .theme-badge { background-color: var(--soft-tint); color: var(--primary); border: 1px solid var(--border-color); }
+
+    .theme-btn-primary {
+      background-color: var(--primary);
+      color: #FFFFFF;
+    }
+    .theme-btn-primary:hover {
+      background-color: var(--primary-hover);
+      transform: translateY(-1px);
+    }
+
+    .theme-btn-secondary {
+      background-color: var(--secondary);
+      color: #FFFFFF;
+    }
+    .theme-btn-secondary:hover {
+      background-color: var(--secondary-hover);
+      transform: translateY(-1px);
+    }
+
+    .theme-input {
+      background-color: #FFFFFF;
+      color: var(--text-primary);
+      border: 1px solid var(--border-color);
+    }
+    .theme-input:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px var(--soft-tint);
+    }
+
+    .theme-card-interactive:hover {
+      border-color: var(--secondary);
+      transform: translateY(-4px);
+    }
+
+    .service-card-active {
+      border-color: var(--primary) !important;
+      box-shadow: 0 0 0 2px var(--soft-tint), var(--shadow-card) !important;
+    }
+
+    .theme-tab-active {
+      background-color: var(--primary) !important;
+      color: #FFFFFF !important;
+      border-color: var(--primary) !important;
+    }
+
+    /* Subtle Shimmer for AI Visual Generation */
+    @keyframes shimmer {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    .ai-shimmer {
+      background: linear-gradient(90deg, transparent 25%, rgba(255, 255, 255, 0.6) 50%, transparent 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s infinite;
+    }
+
+    /* Custom Light Scrollbar */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: var(--bg-main); }
+    ::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 999px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-orange-500 selection:text-white">
+
+  <!-- ==================== 1. STICKY NAVBAR + CUSTOM SVG LOGO + 15s LIGHT THEME PILL ==================== -->
+  <header class="sticky top-0 z-40 theme-nav backdrop-blur-md border-b">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 sm:h-20 py-2 flex items-center justify-between gap-3">
+      <!-- Custom Inline SVG Logo: Digital Solution Hub -->
+      <a href="#top" class="flex items-center gap-2.5 sm:gap-3 shrink-0 group" aria-label="Digital Solution Hub Home">
+        <span class="dsh-logo-slot inline-flex items-center justify-center shrink-0">
+          <svg class="w-11 h-11 sm:w-12 sm:h-12 shrink-0 group-hover:scale-105 transition-transform" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Digital Solution Hub D Emblem">
+            <!-- Soft Rounded Emblem Background -->
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="var(--soft-tint)" stroke="var(--border-color)" stroke-width="1.5"/>
+            <!-- Bold Geometric Stylized Letter D in Primary Brand Purple -->
+            <path d="M18 15H33C43.5 15 50 21.6 50 32C50 42.4 43.5 49 33 49H18V15ZM26.5 22.5V41.5H32.5C38.4 41.5 41.8 37.8 41.8 32C41.8 26.2 38.4 22.5 32.5 22.5H26.5Z" fill="var(--primary)"/>
+            <!-- Dynamic Flowing Orange Swoosh / Wave Sweeping Across Lower Curve -->
+            <path d="M12 45.5C21.5 47.2 34.8 45.8 47.5 35.5C48.8 34.4 50.6 35.8 49.4 37.2C40.2 48.2 26.2 52.8 12.2 49.2C10.5 48.8 10.4 45.2 12 45.5Z" fill="var(--secondary)"/>
+          </svg>
+        </span>
+        <!-- Crisp Vertical Divider Bar -->
+        <div class="h-9 w-[2px] rounded-full" style="background-color: var(--border-color);"></div>
+        <!-- Brand Wordmark & Subtext -->
+        <div class="leading-tight">
+          <span class="block font-display font-extrabold theme-primary-text text-sm sm:text-base tracking-tight">Digital Solution Hub</span>
+          <span class="block text-[9px] sm:text-[10px] font-bold tracking-[0.18em] uppercase theme-text-muted mt-0.5">CREATIVE | DIGITAL | BRANDING</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold theme-text-secondary">
+        <a href="#services" class="hover:opacity-75 transition-opacity">Services</a>
+        <a href="#portfolio" class="hover:opacity-75 transition-opacity">Portfolio</a>
+        <a href="#process" class="hover:opacity-75 transition-opacity">How We Work</a>
+        <a href="#contact" class="hover:opacity-75 transition-opacity">Contact</a>
+      </nav>
+
+      <!-- 15-Second Light Theme Controller Pill + Mobile Menu Toggle -->
+      <div class="flex items-center gap-2">
+        <div class="relative overflow-hidden flex items-center gap-1.5 sm:gap-2 px-2.5 sm:px-3 py-1.5 rounded-full theme-badge text-xs font-semibold shadow-sm">
+          <span class="w-2.5 h-2.5 rounded-full theme-secondary-bg shrink-0 animate-pulse"></span>
+          <span id="themeNameLabel" class="hidden md:inline max-w-[110px] truncate">Brand Light</span>
+          <span id="themeCountdown" class="font-mono text-[11px] px-1.5 py-0.5 rounded-md bg-white/80 theme-primary-text">15s</span>
+
+          <button type="button" id="themePauseBtn" title="Pause / Resume Auto Theme" class="p-1 rounded-full hover:bg-white/70 transition-colors" aria-label="Pause or Resume Auto Theme">
+            <i id="themePauseIcon" data-lucide="pause" class="w-3.5 h-3.5"></i>
+          </button>
+          <button type="button" id="themeNextBtn" title="Switch to Next Light Theme" class="p-1 rounded-full hover:bg-white/70 transition-colors" aria-label="Next Light Theme">
+            <i data-lucide="skip-forward" class="w-3.5 h-3.5"></i>
+          </button>
+
+          <!-- Subtle 15s Progress Bar -->
+          <div class="absolute bottom-0 left-0 right-0 h-[2.5px] bg-black/5">
+            <div id="themeProgressBar" class="h-full theme-secondary-bg transition-all duration-1000 ease-linear" style="width: 100%;"></div>
+          </div>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button type="button" id="mobileMenuBtn" class="lg:hidden p-2.5 rounded-xl theme-badge" aria-label="Toggle Menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t theme-border px-4 py-3 space-y-1.5 bg-white/95">
+      <a href="#services" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold theme-text-primary">Services</a>
+      <a href="#portfolio" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold theme-text-primary">Portfolio</a>
+      <a href="#process" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold theme-text-primary">How We Work</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 rounded-xl text-sm font-semibold theme-text-primary">Contact</a>
+      <a href="https://wa.me/919284683687?text=Hi%20Niraj%2C%20I%20would%20like%20to%20enquire%20about%20Digital%20Solution%20Hub%20services." target="_blank" rel="noopener noreferrer" class="mt-2 flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-sm font-semibold">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== 2. HERO SECTION ==================== -->
+    <section class="relative py-16 sm:py-24 lg:py-28 overflow-hidden border-b theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Hero Brand Badge with Custom Mini SVG Logo -->
+        <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full theme-badge text-xs sm:text-sm font-semibold mb-6 shadow-sm">
+          <span class="dsh-logo-slot-mini inline-flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M16 14H33C44 14 51 21 51 32C51 43 44 50 33 50H16V14ZM25 22V42H32.5C38.6 42 42.2 38.2 42.2 32C42.2 25.8 38.6 22 32.5 22H25Z" fill="var(--primary)"/>
+              <path d="M10 46C20 48 34 46.5 48 35.5C49.5 34.4 51.2 36 49.8 37.5C40.5 48.8 25.5 53.5 10.5 49.8C8.8 49.3 8.5 45.6 10 46Z" fill="var(--secondary)"/>
+            </svg>
+          </span>
+          <span>Digital Solution Hub — Creative | Digital | Branding</span>
+        </div>
+
+        <!-- Headline -->
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold theme-text-primary tracking-tight max-w-4xl mx-auto leading-[1.12]">
+          Graphics Design, Digital Paintings &amp; <span class="theme-secondary-text">Modern Websites.</span>
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg theme-text-secondary max-w-2xl mx-auto leading-relaxed">
+          Led by <strong class="font-bold theme-primary-text">Niraj Kiran Badgujar</strong> (Creative Head). From print-ready corporate stationery and brand kits to expressive digital &amp; real watercolor paintings and responsive websites—crafted to elevate your identity.
+        </p>
+
+        <!-- Hero CTAs -->
+        <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          <a href="#services" class="w-full sm:w-auto px-7 py-3.5 rounded-xl theme-btn-primary font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2 shadow-md">
+            <span>Explore Services</span>
+            <i data-lucide="arrow-down-right" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/919284683687?text=Hi%20Niraj%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20Digital%20Solution%20Hub." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm sm:text-base inline-flex items-center justify-center gap-2 shadow-md transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Quick Studio Highlights (Zero Pricing) -->
+        <div class="mt-12 sm:mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto">
+          <div class="theme-card rounded-2xl p-5 flex flex-col items-center">
+            <span class="font-display text-2xl sm:text-3xl font-extrabold theme-primary-text">100+</span>
+            <span class="mt-1 text-xs sm:text-sm font-medium theme-text-muted">Creative Projects Delivered</span>
+          </div>
+          <div class="theme-card rounded-2xl p-5 flex flex-col items-center">
+            <span class="font-display text-2xl sm:text-3xl font-extrabold theme-secondary-text">3 Verticals</span>
+            <span class="mt-1 text-xs sm:text-sm font-medium theme-text-muted">Design · Paintings · Web</span>
+          </div>
+          <div class="theme-card rounded-2xl p-5 flex flex-col items-center">
+            <span class="font-display text-2xl sm:text-3xl font-extrabold theme-primary-text">100% Custom</span>
+            <span class="mt-1 text-xs sm:text-sm font-medium theme-text-muted">Tailored to Your Vision</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE SERVICES SECTION (3 MAIN CARDS) ==================== -->
+    <section id="services" class="py-16 sm:py-24 theme-surface border-b theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-widest theme-secondary-text">Our Core Verticals</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold theme-text-primary tracking-tight">
+            Click a Service to Open Its Portfolio
+          </h2>
+          <p class="mt-3 text-sm sm:text-base theme-text-secondary">
+            Select any of our three specialized verticals below to immediately explore our work, included deliverables, and request a custom quote.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Service 1: Graphics Design Solution -->
+          <button type="button" id="service-card-graphics" onclick="openServicePortfolio('graphics', true)" class="text-left theme-card theme-card-interactive service-card-active rounded-2xl p-6 sm:p-7 flex flex-col justify-between transition-all cursor-pointer">
+            <div>
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center mb-5">
+                <i data-lucide="pen-tool" class="w-6 h-6 theme-primary-text"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold theme-text-primary">Graphics Design Solution</h3>
+              <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+                Print-ready corporate stationery, ID cards, letterheads, visiting cards, company profiles, and complete brand identity kits.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">ID Card</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Letterhead</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Visiting Card</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Company Profile</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t theme-border flex items-center justify-between text-xs font-bold theme-secondary-text">
+              <span>Explore 5 Design Services</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </button>
+
+          <!-- Service 2: Digital Paintings -->
+          <button type="button" id="service-card-paintings" onclick="openServicePortfolio('paintings', true)" class="text-left theme-card theme-card-interactive rounded-2xl p-6 sm:p-7 flex flex-col justify-between transition-all cursor-pointer">
+            <div>
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center mb-5">
+                <i data-lucide="palette" class="w-6 h-6 theme-primary-text"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold theme-text-primary">Digital Paintings</h3>
+              <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+                Bespoke portrait art and hand-painted originals—from smooth digital smudge portraits to oil, canvas, and real watercolor paintings.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Regular Digital</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Oil Digital</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Canvas Art</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Real Watercolor</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t theme-border flex items-center justify-between text-xs font-bold theme-secondary-text">
+              <span>Explore 4 Painting Styles</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </button>
+
+          <!-- Service 3: Web Services -->
+          <button type="button" id="service-card-web" onclick="openServicePortfolio('web', true)" class="text-left theme-card theme-card-interactive rounded-2xl p-6 sm:p-7 flex flex-col justify-between transition-all cursor-pointer">
+            <div>
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center mb-5">
+                <i data-lucide="code-2" class="w-6 h-6 theme-primary-text"></i>
+              </div>
+              <h3 class="font-display text-xl font-bold theme-text-primary">Web Services</h3>
+              <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+                Responsive, SEO-friendly business websites, e-commerce storefronts, creative portfolios, and custom web apps &amp; dashboards.
+              </p>
+              <div class="mt-4 flex flex-wrap gap-1.5">
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Business Site</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">E-Commerce</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Portfolio</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-lg theme-badge">Web App</span>
+              </div>
+            </div>
+            <div class="mt-6 pt-4 border-t theme-border flex items-center justify-between text-xs font-bold theme-secondary-text">
+              <span>Explore 4 Web Solutions</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. 13-ITEM PORTFOLIO SHOWCASE (ZERO PRICING) ==================== -->
+    <section id="portfolio" class="py-16 sm:py-24 border-b theme-border">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Header & Quick Category Filter Tabs -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest theme-secondary-text">
+              <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              Curated Portfolio Showcase
+            </div>
+            <h2 id="portfolioSectionTitle" class="mt-1.5 font-display text-3xl sm:text-4xl font-extrabold theme-text-primary tracking-tight">
+              Graphics Design Solution Portfolio
+            </h2>
+            <p id="portfolioSectionSubtitle" class="mt-2 text-sm sm:text-base theme-text-secondary max-w-2xl">
+              Print-ready corporate stationery, ID cards, company profiles, and brand creatives. Click any item to view details, upload your own photo, or generate an AI visual.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap gap-2">
+            <button type="button" id="tab-graphics" onclick="openServicePortfolio('graphics', false)" class="theme-tab theme-tab-active px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold border theme-border cursor-pointer">
+              Graphics Design (5)
+            </button>
+            <button type="button" id="tab-paintings" onclick="openServicePortfolio('paintings', false)" class="theme-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold theme-card theme-text-primary cursor-pointer">
+              Digital Paintings (4)
+            </button>
+            <button type="button" id="tab-web" onclick="openServicePortfolio('web', false)" class="theme-tab px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold theme-card theme-text-primary cursor-pointer">
+              Web Services (4)
+            </button>
+          </div>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div id="portfolioGrid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Hidden File Input for Owner Photo Uploads -->
+        <input type="file" id="customPhotoInput" accept="image/*" class="hidden" />
+      </div>
+    </section>
+
+    <!-- ==================== 5. HOW WE WORK (3-STEP PROCESS — NO PRICING) ==================== -->
+    <section id="process" class="py-16 sm:py-24 theme-surface border-b theme-border">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-widest theme-secondary-text">Simple &amp; Transparent</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold theme-text-primary tracking-tight">
+            How We Work
+          </h2>
+          <p class="mt-3 text-sm sm:text-base theme-text-secondary">
+            From your initial idea to final print-ready files, hand-painted art, or live website—our 3-step studio workflow keeps everything smooth and stress-free.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Step 1 -->
+          <div class="theme-card rounded-2xl p-6 sm:p-7 relative">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center">
+                <i data-lucide="message-square-plus" class="w-6 h-6 theme-primary-text"></i>
+              </div>
+              <span class="font-display text-3xl font-black opacity-15 theme-primary-text">01</span>
+            </div>
+            <h3 class="font-display text-lg font-bold theme-text-primary">Share Your Vision</h3>
+            <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+              Tell us about your brand, reference photo, or website goals via WhatsApp or our quick inquiry form. We understand your style and timeline.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="theme-card rounded-2xl p-6 sm:p-7 relative">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center">
+                <i data-lucide="wand-2" class="w-6 h-6 theme-secondary-text"></i>
+              </div>
+              <span class="font-display text-3xl font-black opacity-15 theme-primary-text">02</span>
+            </div>
+            <h3 class="font-display text-lg font-bold theme-text-primary">Design &amp; Craft</h3>
+            <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+              We craft custom layouts, expressive brush strokes, or responsive web interfaces with dedicated attention to detail and collaborative refinements.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="theme-card rounded-2xl p-6 sm:p-7 relative">
+            <div class="flex items-center justify-between mb-5">
+              <div class="w-12 h-12 rounded-xl theme-badge flex items-center justify-center">
+                <i data-lucide="rocket" class="w-6 h-6 theme-primary-text"></i>
+              </div>
+              <span class="font-display text-3xl font-black opacity-15 theme-primary-text">03</span>
+            </div>
+            <h3 class="font-display text-lg font-bold theme-text-primary">Final Delivery</h3>
+            <p class="mt-2 text-sm theme-text-secondary leading-relaxed">
+              Receive high-resolution print-ready files, framed/archival artwork, or your fully launched website—backed by friendly post-delivery support.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#contact" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl theme-btn-secondary font-semibold text-sm sm:text-base shadow-md">
+            <span>Get a Custom Quote</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. CONTACT & INQUIRY SECTION (NO BUDGET FIELD) ==================== -->
+    <section id="contact" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto">
+          <span class="text-xs font-bold uppercase tracking-widest theme-secondary-text">Get In Touch</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-extrabold theme-text-primary tracking-tight">
+            Request a Custom Quote
+          </h2>
+          <p class="mt-3 text-sm sm:text-base theme-text-secondary">
+            Reach out directly via Call, WhatsApp, or Email—or share your project requirements below for a personalized proposal.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Direct Contact Info -->
+          <div class="lg:col-span-5 space-y-5">
+            <div class="theme-card rounded-2xl p-6 space-y-5">
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl theme-badge flex items-center justify-center shrink-0">
+                  <i data-lucide="user-check" class="w-5 h-5 theme-primary-text"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold uppercase tracking-wide theme-text-muted">Creative Head</span>
+                  <span class="block font-display font-bold theme-text-primary text-base">Niraj Kiran Badgujar</span>
+                  <span class="block text-xs theme-text-muted">Digital Solution Hub · Creative | Digital | Branding</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl theme-badge flex items-center justify-center shrink-0">
+                  <i data-lucide="phone-call" class="w-5 h-5 theme-primary-text"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold uppercase tracking-wide theme-text-muted">Phone &amp; WhatsApp</span>
+                  <a href="tel:+919284683687" class="font-bold theme-text-primary hover:underline text-base">+91 9284683687</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-11 h-11 rounded-xl theme-badge flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5 theme-primary-text"></i>
+                </div>
+                <div>
+                  <span class="block text-xs font-bold uppercase tracking-wide theme-text-muted">Email</span>
+                  <a href="mailto:neerajbadgujar90@gmail.com" class="font-bold theme-text-primary hover:underline break-all text-sm sm:text-base">neerajbadgujar90@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t theme-border grid grid-cols-2 gap-3">
+                <a href="tel:+919284683687" class="py-2.5 px-3 rounded-xl theme-btn-primary text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                  Call Now
+                </a>
+                <a href="https://wa.me/919284683687?text=Hi%20Niraj%2C%20I%20would%20like%20to%20discuss%20a%20project%20with%20Digital%20Solution%20Hub." target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold flex items-center justify-center gap-1.5 transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Clean Inquiry Form (No Budget/Price Field) -->
+          <div class="lg:col-span-7 theme-card rounded-2xl p-6 sm:p-8">
+            <form id="contactForm" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="clientName" class="block text-xs font-bold uppercase tracking-wide theme-text-muted mb-1.5">Your Name *</label>
+                  <input type="text" id="clientName" required placeholder="e.g., Rahul Sharma" class="w-full px-4 py-3 rounded-xl theme-input text-sm" />
+                </div>
+                <div>
+                  <label for="clientPhone" class="block text-xs font-bold uppercase tracking-wide theme-text-muted mb-1.5">Phone / WhatsApp *</label>
+                  <input type="tel" id="clientPhone" required placeholder="+91 98XXXXXXXX" class="w-full px-4 py-3 rounded-xl theme-input text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="serviceCategorySelect" class="block text-xs font-bold uppercase tracking-wide theme-text-muted mb-1.5">Service Category</label>
+                  <select id="serviceCategorySelect" class="w-full px-4 py-3 rounded-xl theme-input text-sm">
+                    <option value="Graphics Design Solution">Graphics Design Solution</option>
+                    <option value="Digital Paintings">Digital Paintings</option>
+                    <option value="Web Services">Web Services</option>
+                    <option value="Complete Branding & Web">Complete Branding &amp; Web</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="specificServiceInput" class="block text-xs font-bold uppercase tracking-wide theme-text-muted mb-1.5">Specific Service</label>
+                  <input type="text" id="specificServiceInput" placeholder="e.g., Visiting Card, Oil Painting, Website" class="w-full px-4 py-3 rounded-xl theme-input text-sm" />
+                </div>
+              </div>
+
+              <div>
+                <label for="projectDetails" class="block text-xs font-bold uppercase tracking-wide theme-text-muted mb-1.5">Project Details *</label>
+                <textarea id="projectDetails" rows="4" required placeholder="Tell us about your requirement, preferred style, or timeline..." class="w-full px-4 py-3 rounded-xl theme-input text-sm resize-y"></textarea>
+              </div>
+
+              <div id="formError" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-xl px-3.5 py-2.5"></div>
+              <div id="formSuccess" class="hidden text-xs sm:text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl px-4 py-3"></div>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button type="submit" class="flex-1 py-3.5 px-6 rounded-xl theme-btn-primary font-semibold text-sm flex items-center justify-center gap-2 shadow-md">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  Send Inquiry
+                </button>
+                <button type="button" id="sendViaWhatsappBtn" class="flex-1 py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm flex items-center justify-center gap-2 shadow-md transition-colors">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i>
+                  Send via WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== 7. CLEAN LIGHT FOOTER WITH CUSTOM SVG LOGO ==================== -->
+  <footer class="py-12 border-t theme-border theme-surface">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b theme-border">
+        <!-- Footer Custom SVG Logo -->
+        <a href="#top" class="flex items-center gap-3">
+          <span class="dsh-logo-slot inline-flex items-center justify-center shrink-0">
+            <svg class="w-11 h-11 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Digital Solution Hub Logo">
+              <rect x="2" y="2" width="60" height="60" rx="16" fill="var(--soft-tint)" stroke="var(--border-color)" stroke-width="1.5"/>
+              <path d="M18 15H33C43.5 15 50 21.6 50 32C50 42.4 43.5 49 33 49H18V15ZM26.5 22.5V41.5H32.5C38.4 41.5 41.8 37.8 41.8 32C41.8 26.2 38.4 22.5 32.5 22.5H26.5Z" fill="var(--primary)"/>
+              <path d="M12 45.5C21.5 47.2 34.8 45.8 47.5 35.5C48.8 34.4 50.6 35.8 49.4 37.2C40.2 48.2 26.2 52.8 12.2 49.2C10.5 48.8 10.4 45.2 12 45.5Z" fill="var(--secondary)"/>
+            </svg>
+          </span>
+          <div class="h-9 w-[2px] rounded-full" style="background-color: var(--border-color);"></div>
+          <div class="leading-tight">
+            <span class="block font-display font-extrabold theme-primary-text text-base tracking-tight">Digital Solution Hub</span>
+            <span class="block text-[10px] font-bold tracking-[0.18em] uppercase theme-text-muted mt-0.5">CREATIVE | DIGITAL | BRANDING</span>
+          </div>
+        </a>
+
+        <!-- Quick Links -->
+        <div class="flex flex-wrap items-center justify-center gap-6 text-sm font-semibold theme-text-secondary">
+          <a href="#services" class="hover:opacity-75">Services</a>
+          <a href="#portfolio" class="hover:opacity-75">Portfolio</a>
+          <a href="#process" class="hover:opacity-75">How We Work</a>
+          <a href="#contact" class="hover:opacity-75">Contact</a>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm theme-text-muted">
+        <p>&copy; <span id="currentYear"></span> <strong class="theme-text-primary">Digital Solution Hub</strong> by Niraj Kiran Badgujar. All rights reserved.</p>
+        <p>+91 9284683687 · neerajbadgujar90@gmail.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 8. LIGHTBOX DETAIL MODAL (ZERO PRICING) ==================== -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-50 bg-slate-900/55 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="theme-card rounded-2xl max-w-3xl w-full max-h-[92vh] overflow-y-auto shadow-2xl">
+      <!-- Modal Header -->
+      <div class="sticky top-0 z-10 px-5 sm:px-6 py-4 border-b theme-border flex items-center justify-between gap-4 bg-white">
+        <div>
+          <span id="modalCategoryTag" class="text-[11px] font-bold uppercase tracking-widest theme-secondary-text"></span>
+          <h3 id="modalTitle" class="font-display text-lg sm:text-xl font-extrabold theme-text-primary"></h3>
+        </div>
+        <button type="button" id="closeModalBtn" class="p-2 rounded-xl theme-badge hover:opacity-80" aria-label="Close Modal">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-5 sm:p-6 space-y-5 bg-white">
+        <div id="modalImageContainer" class="w-full max-h-[52vh] min-h-[240px] rounded-xl overflow-hidden border theme-border flex items-center justify-center" style="background: var(--stage-bg);">
+          <!-- Full uncropped image injected here -->
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <span id="modalDelivery" class="px-3.5 py-1.5 rounded-xl theme-badge text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5"></span>
+          <span class="px-3.5 py-1.5 rounded-xl theme-badge text-xs sm:text-sm font-semibold inline-flex items-center gap-1.5">
+            <i data-lucide="award" class="w-3.5 h-3.5 theme-secondary-text"></i>
+            100% Custom Crafted
+          </span>
+        </div>
+
+        <p id="modalDescription" class="text-sm sm:text-base theme-text-secondary leading-relaxed"></p>
+
+        <div>
+          <h4 class="text-xs font-bold uppercase tracking-wider theme-text-muted mb-2.5">Included Deliverables</h4>
+          <ul id="modalDeliverables" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs sm:text-sm theme-text-primary"></ul>
+        </div>
+
+        <!-- Direct Modal Actions -->
+        <div class="pt-4 border-t theme-border flex flex-col sm:flex-row gap-3">
+          <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold flex items-center justify-center gap-2 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            Enquire on WhatsApp
+          </a>
+          <button type="button" id="modalQuoteBtn" class="flex-1 py-3 px-4 rounded-xl theme-btn-primary text-sm font-semibold flex items-center justify-center gap-2">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+            Request Custom Quote
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 9. TOAST NOTIFICATION ==================== -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 max-w-sm transform translate-y-24 opacity-0 pointer-events-none transition-all duration-300">
+    <div class="theme-card rounded-2xl p-4 shadow-2xl flex items-start gap-3">
+      <div class="w-8 h-8 rounded-lg theme-primary-bg text-white flex items-center justify-center shrink-0">
+        <i data-lucide="check" class="w-4 h-4"></i>
+      </div>
+      <div>
+        <h5 id="toastTitle" class="font-display font-bold text-sm theme-text-primary"></h5>
+        <p id="toastMessage" class="text-xs theme-text-secondary mt-0.5"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    // =========================================================================
+    // 0. EASY IMAGE PATHS CONFIG — PUT YOUR OWN LOCAL IMAGE PATHS HERE!
+    //    If a file is not found yet, the site automatically falls back to a
+    //    high-res curated image so nothing ever looks broken.
+    // =========================================================================
+    const MY_IMAGE_PATHS = {
+      // Optional Custom Logo: leave "" to use the built-in Digital Solution Hub SVG logo
+      logo: "", // e.g., "images/logo.png"
+
+      // --- Graphics Design Solution (5) ---
+      idCard: "C:/portfolio/idcard.png",
+      letterhead: "C:/portfolio/letterhead.png",
+      visitingCard: "C:/portfolio/vc.png",
+      companyProfile: "C:/portfolio/companyprofile.png",
+      brandIdentity: "C:/portfolio/IdentityBoard.png",
+
+      // --- Digital Paintings (4) ---
+      regularPainting: "C:/portfolio/regular_painting.jpeg",
+      oilPainting: "C:/portfolio/oil_painting.jpeg",
+      canvasPainting: "C:/portfolio/canvas_painting.jpeg",
+      watercolorPainting: "C:/portfolio/real_painting.jpeg",
+
+      // --- Web Services (4) ---
+      businessWebsite: "C:/portfolio/Business-Website.png",
+      ecommerceStore: "C:/portfolio/E-Commerce.png",
+      creativePortfolio: "C:/portfolio/Portfolio-Website.png",
+      customWebApp: "C:/portfolio/Custom-Web-App.png"
+    };
+
+    // Apply optional custom logo if MY_IMAGE_PATHS.logo is provided
+    function applyCustomLogo() {
+      const logoPath = (MY_IMAGE_PATHS.logo || '').trim();
+      if (!logoPath) return;
+
+      document.querySelectorAll('.dsh-logo-slot').forEach(slot => {
+        const originalSvg = slot.innerHTML;
+        const img = document.createElement('img');
+        img.src = logoPath;
+        img.alt = 'Digital Solution Hub Logo';
+        img.className = 'w-11 h-11 sm:w-12 sm:h-12 object-contain rounded-xl';
+        img.onerror = () => { slot.innerHTML = originalSvg; };
+        slot.innerHTML = '';
+        slot.appendChild(img);
+      });
+
+      document.querySelectorAll('.dsh-logo-slot-mini').forEach(slot => {
+        const originalSvg = slot.innerHTML;
+        const img = document.createElement('img');
+        img.src = logoPath;
+        img.alt = 'Digital Solution Hub';
+        img.className = 'w-5 h-5 object-contain rounded';
+        img.onerror = () => { slot.innerHTML = originalSvg; };
+        slot.innerHTML = '';
+        slot.appendChild(img);
+      });
+    }
+
+    // =========================================================================
+    // 1. 100% LIGHT THEMES — 15-SECOND CONTINUOUS AUTO THEME CHANGER
+    // =========================================================================
+    const LIGHT_THEMES = [
+      { id: 'brand-light', name: 'Brand Light' },
+      { id: 'crisp-studio', name: 'Crisp Studio' },
+      { id: 'fresh-mint', name: 'Fresh Mint' },
+      { id: 'sky-azure', name: 'Sky Azure' },
+      { id: 'warm-blossom', name: 'Warm Blossom' }
+    ];
+
+    let currentThemeIdx = 0;
+    let countdownSec = 15;
+    let isThemePaused = false;
+    let themeInterval = null;
+
+    function applyTheme(index) {
+      currentThemeIdx = (index + LIGHT_THEMES.length) % LIGHT_THEMES.length;
+      const theme = LIGHT_THEMES[currentThemeIdx];
+      document.documentElement.setAttribute('data-theme', theme.id);
+      document.getElementById('themeNameLabel').textContent = theme.name;
+      countdownSec = 15;
+      updateThemeTimerUI();
+    }
+
+    function updateThemeTimerUI() {
+      document.getElementById('themeCountdown').textContent = `${countdownSec}s`;
+      const pct = Math.max(0, (countdownSec / 15) * 100);
+      document.getElementById('themeProgressBar').style.width = `${pct}%`;
+    }
+
+    function startThemeTimer() {
+      if (themeInterval) clearInterval(themeInterval);
+      themeInterval = setInterval(() => {
+        if (isThemePaused) return;
+        countdownSec--;
+        if (countdownSec <= 0) {
+          applyTheme(currentThemeIdx + 1);
+        } else {
+          updateThemeTimerUI();
+        }
+      }, 1000);
+    }
+
+    document.getElementById('themePauseBtn').addEventListener('click', () => {
+      isThemePaused = !isThemePaused;
+      const icon = document.getElementById('themePauseIcon');
+      icon.setAttribute('data-lucide', isThemePaused ? 'play' : 'pause');
+      lucide.createIcons();
+      showToast(isThemePaused ? 'Auto Theme Paused' : 'Auto Theme Resumed', isThemePaused ? 'Staying on current light theme.' : 'Light themes will cycle every 15 seconds.');
+    });
+
+    document.getElementById('themeNextBtn').addEventListener('click', () => {
+      applyTheme(currentThemeIdx + 1);
+    });
+
+    // =========================================================================
+    // 2. PORTFOLIO DATA (13 SERVICES — ZERO PRICING / ZERO COST DISPLAYED)
+    // =========================================================================
+    const CATEGORY_META = {
+      graphics: {
+        title: 'Graphics Design Solution Portfolio',
+        subtitle: 'Print-ready corporate stationery, ID cards, company profiles, and brand creatives. Click any item to view details, upload your own photo, or generate an AI visual.',
+        serviceLabel: 'Graphics Design Solution'
+      },
+      paintings: {
+        title: 'Digital & Real Watercolor Paintings',
+        subtitle: 'Expressive digital portraits, oil & canvas textures, and hand-painted watercolor originals crafted for gifting and wall decor.',
+        serviceLabel: 'Digital Paintings'
+      },
+      web: {
+        title: 'Web Services & Development Portfolio',
+        subtitle: 'Fast, responsive, SEO-friendly business websites, e-commerce storefronts, creative portfolios, and custom web apps.',
+        serviceLabel: 'Web Services'
+      }
+    };
+
+    const PORTFOLIO_DATA = {
+      graphics: [
+        {
+          id: 'gfx-idcard',
+          imageKey: 'idCard',
+          fit: 'contain',
+          title: 'ID Card Design',
+          tag: 'Corporate & Institutional',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1611532736597-de2d4265fba3?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Modern corporate employee ID card badge mockup on a bright clean minimalist desk, purple and orange brand accents, daylight studio photography',
+          description: 'Clean, modern corporate and institutional employee ID card design with matching lanyard, QR code, and print-ready CMYK bleed setup.',
+          deliverables: ['Front & Back Print-Ready PDF', 'Editable Source File', 'Lanyard & Badge Mockup', 'QR / Barcode Integration']
+        },
+        {
+          id: 'gfx-letterhead',
+          imageKey: 'letterhead',
+          fit: 'contain',
+          title: 'Letterhead Design',
+          tag: 'Executive Stationery',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Executive corporate A4 letterhead stationery paper mockup on a bright minimalist desk, crisp typography, purple and orange accents',
+          description: 'Executive A4 corporate letterhead and matching envelope design engineered for official correspondence, invoices, and proposals.',
+          deliverables: ['A4 Print-Ready CMYK PDF', 'MS Word Editable Template', 'Matching Envelope Layout', 'Brand Header & Footer']
+        },
+        {
+          id: 'gfx-visiting',
+          imageKey: 'visitingCard',
+          fit: 'contain',
+          title: 'Visiting Card',
+          tag: 'Matte & Foil Finish',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Luxury double-sided business visiting cards stacked on a bright warm studio surface, deep purple and vibrant orange accents',
+          description: 'Premium double-sided visiting card design with matte lamination, spot UV, or gold-foil finish options to leave a lasting impression.',
+          deliverables: ['Front & Back CMYK Files', 'Spot UV / Foil Mask Layer', 'QR Digital Contact Link', '3D Presentation Mockup']
+        },
+        {
+          id: 'gfx-profile',
+          imageKey: 'companyProfile',
+          fit: 'contain',
+          title: 'Company Profile',
+          tag: 'Brochure & Deck',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Open modern corporate company profile brochure spread on a bright sleek desk, editorial grid layout, vibrant branding',
+          description: 'Multi-page corporate company profile and brochure layout that presents your mission, services, and milestones with editorial polish.',
+          deliverables: ['Multi-Page Print & Digital PDF', 'Custom Infographics & Icons', 'Cover & Spread Layouts', 'Web-Optimized Shareable Version']
+        },
+        {
+          id: 'gfx-brandkit',
+          imageKey: 'brandIdentity',
+          fit: 'contain',
+          title: 'Brand Identity & Social Kit',
+          tag: 'Complete Brand System',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Complete brand identity guidelines board on a bright white surface with logo variations, color swatches, typography, and social templates',
+          description: 'Cohesive brand identity system featuring logo variations, color palette, typography, stationery, and social media creatives.',
+          deliverables: ['Logo Variations & Brand Board', 'Instagram & WhatsApp Creatives', 'Color & Typography Guide', 'High-Res PNG & Print PDF']
+        }
+      ],
+      paintings: [
+        {
+          id: 'art-regular',
+          imageKey: 'regularPainting',
+          fit: 'contain',
+          title: 'Regular Digital Painting',
+          tag: 'Smooth Portrait Art',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Vibrant smooth digital portrait painting with soft pastel studio lighting and delicate brushwork, bright gallery quality art',
+          description: 'Smooth, vibrant digital smudge portrait crafted with soft studio lighting—ideal for personalized gifts, anniversaries, and profile art.',
+          deliverables: ['High-Res Print-Ready JPG & PNG', 'Custom Background Styling', 'Color & Detail Retouching', 'Digital & Frame-Ready Sizes']
+        },
+        {
+          id: 'art-oil',
+          imageKey: 'oilPainting',
+          fit: 'contain',
+          title: 'Oil Digital Painting',
+          tag: 'Expressive Brushstrokes',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Rich textured digital oil painting portrait with expressive impasto brushstrokes and warm gallery lighting',
+          description: 'Expressive oil-painting brush stroke portrait with rich lighting, lifelike tones, and signature artistry tailored for statement wall decor.',
+          deliverables: ['Oil-Texture High-Res Artwork', 'Custom Lighting & Brush Detailing', 'Print-Ready File for Framing', 'Signed Digital Master Copy']
+        },
+        {
+          id: 'art-canvas',
+          imageKey: 'canvasPainting',
+          fit: 'contain',
+          title: 'Canvas Digital Painting',
+          tag: 'Gallery Print Finish',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Gallery-wrapped fine art canvas painting displayed on a bright modern studio wall, rich canvas texture',
+          description: 'Warm, gallery-finish textured portrait crafted specifically for canvas print and framing with subtle tones and timeless presentation.',
+          deliverables: ['Canvas-Ready High-DPI File', 'Gallery Wrap Bleed Margins', 'Warm Tonal & Texture Grading', 'Multiple Aspect Ratio Exports']
+        },
+        {
+          id: 'art-watercolor',
+          imageKey: 'watercolorPainting',
+          fit: 'contain',
+          title: 'Real Water Colour Paintings',
+          tag: 'Hand-Painted Original',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Authentic hand-painted watercolor landscape painting on textured cold-pressed cotton paper with vibrant coastal hues',
+          description: 'Authentic hand-painted watercolor artwork on archival paper—custom landscapes, portraits, and bespoke originals crafted by hand.',
+          deliverables: ['Original Hand-Painted Paper Artwork', 'Archival Watercolor Pigments', 'Protective Varnish & Safe Packaging', 'Optional Custom Framing Guidance']
+        }
+      ],
+      web: [
+        {
+          id: 'web-business',
+          imageKey: 'businessWebsite',
+          fit: 'contain',
+          title: 'Business Website Development',
+          tag: 'Corporate & Local Brands',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Sleek modern light-themed corporate business website displayed on a laptop and smartphone on a bright clean studio desk',
+          description: 'Build a powerful online presence with a fast, secure, mobile-responsive, and SEO-friendly website designed to convert visitors into leads.',
+          deliverables: ['Custom Responsive Business Website', 'SEO-Friendly & Fast Loading', 'Easy-to-Manage CMS Setup', 'WhatsApp & Lead Capture Forms']
+        },
+        {
+          id: 'web-ecommerce',
+          imageKey: 'ecommerceStore',
+          fit: 'contain',
+          title: 'E-Commerce Storefront',
+          tag: 'Online Store & Payments',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Modern bright e-commerce online store UI on laptop and mobile phone with shopping cart and clean product grid',
+          description: 'Launch your scalable online store with product & inventory management, secure UPI/card payment gateway, discounts, and order tracking.',
+          deliverables: ['Custom Online Storefront', 'Secure UPI / Card Payment Gateway', 'Product & Inventory Management', 'Order, Delivery & Sales Reports']
+        },
+        {
+          id: 'web-portfolio',
+          imageKey: 'creativePortfolio',
+          fit: 'contain',
+          title: 'Creative Portfolio Website',
+          tag: 'Personal & Agency Brands',
+          delivery: 'Fast Delivery',
+          fallbackImage: 'https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Minimalist bright creative designer portfolio website mockup on a sleek laptop with bold typography and project gallery',
+          description: 'Showcase your work with a personalized portfolio website featuring categorized project galleries, skills, downloadable CV, and hire-me form.',
+          deliverables: ['Personalized Branded Portfolio', 'Categorized Project Showcase', 'Resume / CV Download & Contact Form', 'Mobile, Tablet & Desktop Responsive']
+        },
+        {
+          id: 'web-dashboard',
+          imageKey: 'customWebApp',
+          fit: 'contain',
+          title: 'Custom Web App & Dashboard',
+          tag: 'SaaS & Business Automation',
+          delivery: 'Custom Timeline',
+          fallbackImage: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80',
+          aiPrompt: 'Clean bright light-mode SaaS analytics dashboard web application UI on a wide monitor with charts and KPI cards',
+          description: 'Powerful, secure, and scalable custom web applications with interactive data dashboards, user roles, HRMS, CRM, and workflow automation.',
+          deliverables: ['Custom Web App & Interactive Dashboard', 'Role-Based Access & Security', 'Data Management & Live Reports', 'HRMS, CRM or Inventory Modules']
+        }
+      ]
+    };
+
+    // =========================================================================
+    // 3. CUSTOM PHOTO STORAGE (localStorage) + AI VISUAL GENERATION (Gemini API)
+    // =========================================================================
+    const STORAGE_KEY = 'dsh_custom_photos_light_v1';
+    let customPhotos = {};
+    try {
+      customPhotos = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    } catch (e) {
+      customPhotos = {};
+    }
+
+    const aiImageCache = {};
+    let activeCategory = 'graphics';
+    let pendingUploadItemId = null;
+
+    function saveCustomPhotos() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(customPhotos));
+      } catch (e) {
+        showToast('Storage Notice', 'Photo applied for this session (image too large for permanent browser storage).');
+      }
+    }
+
+    function getResolvedImage(item) {
+      const localPath = (MY_IMAGE_PATHS[item.imageKey] || '').trim();
+      return customPhotos[item.id] || aiImageCache[item.id] || localPath || item.fallbackImage;
+    }
+
+    // Smart Multi-Stage Fallback: Local Path -> Curated Unsplash -> Styled Inline SVG
+    window.handleImageError = function(imgEl, fallbackUrl, title, tag) {
+      if (!imgEl.dataset.triedFallback && fallbackUrl && imgEl.src !== fallbackUrl) {
+        imgEl.dataset.triedFallback = 'true';
+        // Use clean full-bleed cover for curated fallback stock photos
+        imgEl.classList.remove('object-contain', 'p-2');
+        imgEl.classList.add('object-cover');
+        imgEl.src = fallbackUrl;
+        return;
+      }
+      imgEl.onerror = null;
+      const safeTitle = String(title).replace(/[<>&"]/g, '');
+      const safeTag = String(tag).replace(/[<>&"]/g, '');
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+          <defs>
+            <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#FFF3E7"/>
+              <stop offset="100%" stop-color="#E8E0F5"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="500" fill="url(#g)"/>
+          <circle cx="680" cy="90" r="140" fill="rgba(75,14,115,0.06)"/>
+          <circle cx="120" cy="420" r="170" fill="rgba(255,122,0,0.08)"/>
+          <text x="50%" y="43%" text-anchor="middle" fill="#FF7A00" font-family="Montserrat, sans-serif" font-size="16" font-weight="700" letter-spacing="3">${safeTag.toUpperCase()}</text>
+          <text x="50%" y="54%" text-anchor="middle" fill="#4B0E73" font-family="Montserrat, sans-serif" font-size="30" font-weight="800">${safeTitle}</text>
+          <text x="50%" y="65%" text-anchor="middle" fill="#6E5B85" font-family="Poppins, sans-serif" font-size="14">Digital Solution Hub · Creative | Digital | Branding</text>
+        </svg>`;
+      imgEl.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    };
+
+    // Custom Photo Upload Handlers
+    const customPhotoInput = document.getElementById('customPhotoInput');
+    window.triggerCustomUpload = function(itemId) {
+      pendingUploadItemId = itemId;
+      customPhotoInput.value = '';
+      customPhotoInput.click();
+    };
+
+    customPhotoInput.addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file || !pendingUploadItemId) return;
+      const reader = new FileReader();
+      reader.onload = (evt) => {
+        customPhotos[pendingUploadItemId] = evt.target.result;
+        saveCustomPhotos();
+        renderPortfolioCategory(activeCategory);
+        showToast('Photo Updated!', 'Your custom image is now displayed on this card.');
+      };
+      reader.readAsDataURL(file);
+    });
+
+    window.resetCustomPhoto = function(itemId) {
+      delete customPhotos[itemId];
+      delete aiImageCache[itemId];
+      saveCustomPhotos();
+      renderPortfolioCategory(activeCategory);
+      showToast('Photo Reset', 'Restored default curated image.');
+    };
+
+    // Exponential Backoff Fetch for Gemini AI Visual Generation
+    async function fetchWithBackoff(url, options, maxRetries = 4) {
+      let delay = 1000;
+      for (let attempt = 0; attempt <= maxRetries; attempt++) {
+        try {
+          const res = await fetch(url, options);
+          if (res.ok) return res;
+          if (res.status !== 429 && res.status < 500) throw new Error(`HTTP ${res.status}`);
+        } catch (err) {
+          if (attempt === maxRetries) throw err;
+        }
+        await new Promise(r => setTimeout(r, delay));
+        delay *= 2;
+      }
+    }
+
+    window.generateAIVisual = async function(category, itemId) {
+      const item = PORTFOLIO_DATA[category].find(i => i.id === itemId);
+      if (!item) return;
+
+      const wrap = document.getElementById(`img-wrap-${itemId}`);
+      if (wrap) {
+        wrap.innerHTML = `
+          <div class="w-full h-full ai-shimmer flex flex-col items-center justify-center gap-2 p-4" style="background: var(--stage-bg);">
+            <i data-lucide="sparkles" class="w-6 h-6 theme-secondary-text animate-pulse"></i>
+            <span class="text-xs font-bold theme-primary-text">Generating AI Visual...</span>
+          </div>`;
+        lucide.createIcons();
+      }
+
+      try {
+        const apiKey = "";
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite-image:generateContent?key=${apiKey}`;
+        const payload = {
+          contents: [{ parts: [{ text: item.aiPrompt }] }],
+          generationConfig: { responseModalities: ['TEXT', 'IMAGE'] }
+        };
+
+        const response = await fetchWithBackoff(apiUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        const result = await response.json();
+        const part = result?.candidates?.[0]?.content?.parts?.find(p => p.inlineData);
+
+        if (part?.inlineData?.data) {
+          const mime = part.inlineData.mimeType || 'image/png';
+          aiImageCache[itemId] = `data:${mime};base64,${part.inlineData.data}`;
+          delete customPhotos[itemId];
+          renderPortfolioCategory(activeCategory);
+          showToast('AI Visual Ready!', `Fresh artwork generated for ${item.title}.`);
+        } else {
+          throw new Error('No image returned');
+        }
+      } catch (err) {
+        renderPortfolioCategory(activeCategory);
+        showToast('AI Visual Unavailable', 'Kept your curated high-res image.');
+      }
+    };
+
+    // =========================================================================
+    // 4. RENDER PORTFOLIO & SWITCH CATEGORIES (ZERO PRICING)
+    // =========================================================================
+    function renderPortfolioCategory(category) {
+      activeCategory = category;
+      const meta = CATEGORY_META[category];
+      const items = PORTFOLIO_DATA[category];
+
+      document.getElementById('portfolioSectionTitle').textContent = meta.title;
+      document.getElementById('portfolioSectionSubtitle').textContent = meta.subtitle;
+
+      ['graphics', 'paintings', 'web'].forEach(cat => {
+        const card = document.getElementById(`service-card-${cat}`);
+        const tab = document.getElementById(`tab-${cat}`);
+        if (cat === category) {
+          card.classList.add('service-card-active');
+          tab.classList.add('theme-tab-active');
+          tab.classList.remove('theme-card', 'theme-text-primary');
+        } else {
+          card.classList.remove('service-card-active');
+          tab.classList.remove('theme-tab-active');
+          tab.classList.add('theme-card', 'theme-text-primary');
+        }
+      });
+
+      const grid = document.getElementById('portfolioGrid');
+      grid.innerHTML = items.map(item => {
+        const imgSrc = getResolvedImage(item);
+        const hasCustom = Boolean(customPhotos[item.id] || aiImageCache[item.id]);
+        const safeTitle = item.title.replace(/'/g, "\\'");
+        const safeTag = item.tag.replace(/'/g, "\\'");
+        const safeFallback = item.fallbackImage.replace(/'/g, "\\'");
+        const fitClass = item.fit === 'contain' ? 'object-contain p-2' : 'object-cover';
+
+        return `
+        <article class="group theme-card theme-card-interactive rounded-2xl overflow-hidden flex flex-col justify-between transition-all">
+          <div>
+            <!-- Image Frame -->
+            <div onclick="openLightbox('${category}', '${item.id}')" id="img-wrap-${item.id}" class="cursor-pointer relative aspect-[16/10] w-full overflow-hidden border-b theme-border flex items-center justify-center" style="background: var(--stage-bg);">
+              <img
+                src="${imgSrc}"
+                alt="${item.title}"
+                loading="lazy"
+                onerror="handleImageError(this, '${safeFallback}', '${safeTitle}', '${safeTag}')"
+                class="w-full h-full ${fitClass} group-hover:scale-105 transition-transform duration-500"
+              />
+              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-white/90 backdrop-blur-sm theme-primary-text text-[11px] font-bold shadow-sm">
+                ${item.delivery}
+              </span>
+            </div>
+
+            <!-- Card Content -->
+            <div class="p-5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-[11px] font-bold uppercase tracking-wider theme-secondary-text">${item.tag}</span>
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="event.stopPropagation(); triggerCustomUpload('${item.id}')" title="Upload Your Own Photo" class="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-1 rounded-lg theme-badge hover:opacity-80">
+                    <i data-lucide="upload" class="w-3 h-3"></i>
+                    Upload
+                  </button>
+                  <button type="button" onclick="event.stopPropagation(); generateAIVisual('${category}', '${item.id}')" title="Generate AI Visual" class="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-1 rounded-lg theme-badge hover:opacity-80">
+                    <i data-lucide="sparkles" class="w-3 h-3 theme-secondary-text"></i>
+                    AI Visual
+                  </button>
+                  ${hasCustom ? `
+                    <button type="button" onclick="event.stopPropagation(); resetCustomPhoto('${item.id}')" title="Reset Image" class="inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-1 rounded-lg bg-red-50 text-red-600 border border-red-200 hover:opacity-80">
+                      <i data-lucide="rotate-ccw" class="w-3 h-3"></i>
+                    </button>` : ''}
+                </div>
+              </div>
+
+              <h3 onclick="openLightbox('${category}', '${item.id}')" class="cursor-pointer mt-2.5 font-display text-lg font-bold theme-text-primary group-hover:opacity-85">
+                ${item.title}
+              </h3>
+              <p class="mt-1.5 text-sm theme-text-secondary leading-relaxed">
+                ${item.description}
+              </p>
+            </div>
+          </div>
+
+          <div class="px-5 py-3.5 border-t theme-border flex items-center justify-between gap-2">
+            <button type="button" onclick="openLightbox('${category}', '${item.id}')" class="text-xs font-bold theme-primary-text inline-flex items-center gap-1 hover:underline">
+              View Details
+              <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+            </button>
+            <a href="https://wa.me/919284683687?text=${encodeURIComponent(`Hi Niraj, I would like to enquire about "${item.title}" under ${meta.serviceLabel} from Digital Solution Hub.`)}" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-600 hover:underline inline-flex items-center gap-1">
+              <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+              Enquire on WhatsApp
+            </a>
+          </div>
+        </article>`;
+      }).join('');
+
+      lucide.createIcons();
+    }
+
+    window.openServicePortfolio = function(category, shouldScroll = true) {
+      renderPortfolioCategory(category);
+      if (shouldScroll) {
+        document.getElementById('portfolio').scrollIntoView({ behavior: 'smooth' });
+      }
+    };
+
+    // =========================================================================
+    // 5. LIGHTBOX DETAIL MODAL (ZERO PRICING)
+    // =========================================================================
+    const lightboxModal = document.getElementById('lightboxModal');
+    let currentModalItem = null;
+    let currentModalCategory = null;
+
+    window.openLightbox = function(category, itemId) {
+      const item = PORTFOLIO_DATA[category].find(i => i.id === itemId);
+      if (!item) return;
+      currentModalItem = item;
+      currentModalCategory = category;
+
+      const meta = CATEGORY_META[category];
+      const safeTitle = item.title.replace(/'/g, "\\'");
+      const safeTag = item.tag.replace(/'/g, "\\'");
+      const safeFallback = item.fallbackImage.replace(/'/g, "\\'");
+
+      document.getElementById('modalCategoryTag').textContent = `${meta.serviceLabel} · ${item.tag}`;
+      document.getElementById('modalTitle').textContent = item.title;
+      document.getElementById('modalDelivery').innerHTML = `<i data-lucide="clock" class="w-3.5 h-3.5 theme-primary-text"></i> ${item.delivery}`;
+      document.getElementById('modalDescription').textContent = item.description;
+
+      document.getElementById('modalImageContainer').innerHTML = `
+        <img
+          src="${getResolvedImage(item)}"
+          alt="${item.title}"
+          onerror="handleImageError(this, '${safeFallback}', '${safeTitle}', '${safeTag}')"
+          class="max-h-[50vh] w-auto max-w-full object-contain rounded-lg"
+        />`;
+
+      document.getElementById('modalDeliverables').innerHTML = item.deliverables
+        .map(d => `<li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 theme-secondary-text shrink-0"></i><span>${d}</span></li>`)
+        .join('');
+
+      const waMsg = `Hi Niraj, I would like to enquire about "${item.title}" under ${meta.serviceLabel} from Digital Solution Hub. Please share details!`;
+      document.getElementById('modalWhatsappBtn').href = `https://wa.me/919284683687?text=${encodeURIComponent(waMsg)}`;
+
+      lightboxModal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      lucide.createIcons();
+    };
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.getElementById('closeModalBtn').addEventListener('click', closeLightbox);
+    lightboxModal.addEventListener('click', (e) => {
+      if (e.target === lightboxModal) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+    });
+
+    document.getElementById('modalQuoteBtn').addEventListener('click', () => {
+      if (!currentModalItem) return;
+      const meta = CATEGORY_META[currentModalCategory];
+      closeLightbox();
+      document.getElementById('serviceCategorySelect').value = meta.serviceLabel;
+      document.getElementById('specificServiceInput').value = currentModalItem.title;
+      document.getElementById('projectDetails').value = `I would like a custom quote for ${currentModalItem.title} (${meta.serviceLabel}).\n\nMy requirements: `;
+      document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('clientName').focus(), 450);
+    });
+
+    // =========================================================================
+    // 6. CONTACT FORM VALIDATION, WHATSAPP SEND, MOBILE MENU & TOAST
+    // =========================================================================
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    const contactForm = document.getElementById('contactForm');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+      const details = document.getElementById('projectDetails').value.trim();
+      const errBox = document.getElementById('formError');
+      const okBox = document.getElementById('formSuccess');
+
+      errBox.classList.add('hidden');
+      okBox.classList.add('hidden');
+
+      if (!name || !phone || !details) {
+        errBox.textContent = 'Please fill in your name, phone/WhatsApp number, and project details.';
+        errBox.classList.remove('hidden');
+        return;
+      }
+
+      okBox.textContent = `Thank you, ${name}! Your inquiry has been received. Niraj Kiran Badgujar will contact you shortly on ${phone}.`;
+      okBox.classList.remove('hidden');
+      contactForm.reset();
+      showToast('Inquiry Sent!', `Thanks ${name}! We'll reach out shortly.`);
+    });
+
+    document.getElementById('sendViaWhatsappBtn').addEventListener('click', () => {
+      const name = document.getElementById('clientName').value.trim() || 'Client';
+      const phone = document.getElementById('clientPhone').value.trim();
+      const category = document.getElementById('serviceCategorySelect').value;
+      const specific = document.getElementById('specificServiceInput').value.trim();
+      const details = document.getElementById('projectDetails').value.trim();
+
+      const msg = [
+        `Hi Niraj, I'm ${name} reaching out via Digital Solution Hub:`,
+        phone ? `• Phone: ${phone}` : null,
+        `• Category: ${category}`,
+        specific ? `• Specific Service: ${specific}` : null,
+        details ? `• Details: ${details}` : `• Details: Please share a custom quote.`
+      ].filter(Boolean).join('\n');
+
+      window.open(`https://wa.me/919284683687?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+    });
+
+    let toastTimer = null;
+    function showToast(title, message) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toastTitle').textContent = title;
+      document.getElementById('toastMessage').textContent = message;
+      toast.classList.remove('translate-y-24', 'opacity-0', 'pointer-events-none');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-24', 'opacity-0', 'pointer-events-none');
+      }, 3600);
+    }
+
+    // =========================================================================
+    // 7. INITIALIZE APPLICATION
+    // =========================================================================
+    window.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('currentYear').textContent = new Date().getFullYear();
+      applyCustomLogo();
+      applyTheme(0);
+      startThemeTimer();
+      renderPortfolioCategory('graphics');
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
